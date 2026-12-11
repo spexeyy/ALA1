@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "titulo": "Estudiar HTML",
+    "descripcion": "Etiquetas semánticas y formularios",
+    "estado": "En curso",
+    "dificultad": 1,
+    "vencimiento": "2026-12-20T03:00:00.000Z",
+    "creacion": "2026-12-01T03:00:00.000Z",
+    "ultimaEdicion": "2026-12-01T03:00:00.000Z",
+    "eliminada": false
+  },
+  {
+    "id": 2,
+    "titulo": "Practicar HTML y CSS",
+    "descripcion": "Maquetar la página de inicio",
+    "estado": "Pendiente",
+    "dificultad": 2,
+    "vencimiento": "2026-12-14T03:00:00.000Z",
+    "creacion": "2026-12-02T03:00:00.000Z",
+    "ultimaEdicion": "2026-12-02T03:00:00.000Z",
+    "eliminada": false
+  },
+  {
+    "id": 3,
+    "titulo": "Entregar TP final de Paradigmas",
+    "descripcion": "Subir el repo y completar el formulario",
+    "estado": "En curso",
+    "dificultad": 3,
+    "vencimiento": "2026-12-11T03:00:00.000Z",
+    "creacion": "2026-12-03T03:00:00.000Z",
+    "ultimaEdicion": "2026-12-03T03:00:00.000Z",
+    "eliminada": false
+  },
+  {
+    "id": 4,
+    "titulo": "Preparar exposición de Paradigmas",
+    "descripcion": "",
+    "estado": "Pendiente",
+    "dificultad": 3,
+    "vencimiento": "2026-12-15T03:00:00.000Z",
+    "creacion": "2026-12-04T03:00:00.000Z",
+    "ultimaEdicion": "2026-12-04T03:00:00.000Z",
+    "eliminada": false
+  },
+  {
+    "id": 5,
+    "titulo": "Comprar regalo de cumpleaños",
+    "descripcion": "",
+    "estado": "Pendiente",
+    "dificultad": 1,
+    "vencimiento": "2026-12-05T03:00:00.000Z",
+    "creacion": "2026-12-05T03:00:00.000Z",
+    "ultimaEdicion": "2026-12-05T03:00:00.000Z",
+    "eliminada": false
+  },
+  {
+    "id": 6,
+    "titulo": "Pagar factura de internet",
+    "descripcion": "",
+    "estado": "Terminada",
+    "dificultad": 1,
+    "vencimiento": "2026-12-01T03:00:00.000Z",
+    "creacion": "2026-11-06T03:00:00.000Z",
+    "ultimaEdicion": "2026-11-06T03:00:00.000Z",
+    "eliminada": false
+  },
+  {
+    "id": 7,
+    "titulo": "Leer documentación de JavaScript",
+    "descripcion": "Capítulo de prototipos",
+    "estado": "Cancelada",
+    "dificultad": 2,
+    "vencimiento": null,
+    "creacion": "2026-11-07T03:00:00.000Z",
+    "ultimaEdicion": "2026-11-07T03:00:00.000Z",
+    "eliminada": false
+  },
+  {
+    "id": 8,
+    "titulo": "Repasar programación funcional",
+    "descripcion": "map, filter, reduce y composición",
+    "estado": "Pendiente",
+    "dificultad": 2,
+    "vencimiento": "2026-12-13T03:00:00.000Z",
+    "creacion": "2026-12-08T03:00:00.000Z",
+    "ultimaEdicion": "2026-12-08T03:00:00.000Z",
+    "eliminada": false
+  },
+  {
+    "id": 9,
+    "titulo": "Ordenar el escritorio",
+    "descripcion": "",
+    "estado": "Terminada",
+    "dificultad": 1,
+    "vencimiento": null,
+    "creacion": "2026-12-09T03:00:00.000Z",
+    "ultimaEdicion": "2026-12-09T03:00:00.000Z",
+    "eliminada": false
+  },
+  {
+    "id": 10,
+    "titulo": "Tarea de prueba",
+    "descripcion": "",
+    "estado": "Pendiente",
+    "dificultad": 1,
+    "vencimiento": null,
+    "creacion": "2026-12-09T03:00:00.000Z",
+    "ultimaEdicion": "2026-12-10T03:00:00.000Z",
+    "eliminada": true
+  }
+]
